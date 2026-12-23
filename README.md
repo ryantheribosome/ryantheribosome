@@ -10,11 +10,11 @@ Electrical engineering student at the University of Colorado Boulder. I build pr
 
 A team lab project for ECEN 1400. A menu controller with a color display sends wireless commands to a robot and a snack hopper. The robot firmware handles dual-motor control and uses a reflectance sensor to pause and stop at tape markers.
 
-### [SumoBot](https://github.com/BenSuda14/SumoBot-Integration-Team6)
+### [SumoBot](https://github.com/ryantheribosome/SumoBot-Integration-Team6)
 
 **ECEN 2440 | Team 6**
 
-Our team tested the path from a gamepad input to a motor response. The integration repository includes transmitter, receiver and motor tests alongside the firmware archive.
+I modeled the wedge in Onshape and worked on raise/lower testing. Our two-Pico robot used infrared commands for motor control. The project write-up explains why the robot lost traction during competition.
 
 ### [FreeClicks](https://github.com/ryantheribosome/FreeClicks)
 
