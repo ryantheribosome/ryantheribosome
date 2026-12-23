@@ -1,0 +1,37 @@
+# Ryan Djaber
+
+Electrical engineering student at the University of Colorado Boulder. I build projects that connect hardware, software and the people using them.
+
+## Featured projects
+
+### [Munch Mobile](https://github.com/ryantheribosome/MunchMobile)
+
+**Tabletop food-delivery robot | C++, ESP32, ESP-NOW**
+
+A team lab project for ECEN 1400. A menu controller with a color display sends wireless commands to a robot and a snack hopper. The robot firmware handles dual-motor control and uses a reflectance sensor to pause and stop at tape markers.
+
+### [SumoBot](https://github.com/BenSuda14/SumoBot-Integration-Team6)
+
+**ECEN 2440 | Team 6**
+
+Our team tested the path from a gamepad input to a motor response. The integration repository includes transmitter, receiver and motor tests alongside the firmware archive.
+
+### [FreeClicks](https://github.com/ryantheribosome/FreeClicks)
+
+**Windows desktop tooling | C#, WinForms**
+
+A dashboard and command-line client let local agents interact with selected windows while the user keeps control of the mouse. The smoke test checks that clicks reach the intended control.
+
+### [Superpower Sim](https://github.com/ryantheribosome/superpowersim-roblox-)
+
+**Roblox action game scripts | Lua**
+
+Gameplay code from a game I developed over several months, including combo-based spell casting, enemy behavior, leveling and saved player progress.
+
+## Tools used in these projects
+
+| Area | Tools |
+| --- | --- |
+| Embedded | C++, Arduino, ESP32-C3, ESP-NOW, SPI display, PWM motor control, analog sensing |
+| Desktop | C#, WinForms, named pipes |
+| Games | Lua, Roblox Studio, client-server events, DataStores |
