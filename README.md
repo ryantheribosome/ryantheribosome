@@ -16,6 +16,12 @@ A team lab project for ECEN 1400. A menu controller with a color display sends w
 
 I modeled the wedge in Onshape and worked on raise/lower testing. Our two-Pico robot used infrared commands for motor control. The project write-up explains why the robot lost traction during competition.
 
+### [Unify](https://github.com/ryantheribosome/unify)
+
+**Developer dashboard | Node.js, JavaScript, PowerShell**
+
+I built Unify to keep track of coding assistants across projects. I can select a workspace, see which jobs are active and review recent Codex and T3 conversations without switching between apps. Unify opens local databases in read-only mode and keeps remote access off by default.
+
 ### [FreeClicks](https://github.com/ryantheribosome/FreeClicks)
 
 **Windows desktop tooling | C#, WinForms**
@@ -34,4 +40,5 @@ Gameplay code from a game I developed over several months, including combo-based
 | --- | --- |
 | Embedded | C++, Arduino, ESP32-C3, ESP-NOW, SPI display, PWM motor control, analog sensing |
 | Desktop | C#, WinForms, named pipes |
+| Dashboard | Node.js, JavaScript, PowerShell |
 | Games | Lua, Roblox Studio, client-server events, DataStores |
